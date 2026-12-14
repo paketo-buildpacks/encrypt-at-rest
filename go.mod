@@ -5,12 +5,12 @@ go 1.27.4
 require (
 	github.com/buildpacks/libcnb v1.30.4
 	github.com/minio/sio v0.5.1
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 	github.com/paketo-buildpacks/libpak v1.73.0
 	github.com/sclevine/spec v1.4.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.59.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/crypto v0.61.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
@@ -27,6 +27,6 @@ require (
 	github.com/stretchr/objx v0.8.0 // indirect
 	github.com/xi2/xz v0.0.0-20171230120015-48954b6210f8 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
